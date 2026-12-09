@@ -2,6 +2,16 @@
 
 This is a personal reference repository for setting up an EJS and TypeScript project. 
 
+**Table of Contents**
+
+1. [Init a Vanilla JS Project](#init-a-vanilla-js-project)
+2. [Gitignore](#gitignore)
+3. [TypeScript-ify the Project](#typeScript-ify-the-project)
+4. [Compile TypeScript and Run with Node](#compile-typescript-and-run-with-node)
+5. [Set up EJS](#set-up-ejs)
+6. [Convert to a Library](#convert-to-a-library)
+7. [Adding Cleanup](#adding-cleanup)
+
 ### Init a Vanilla JS Project
 
 I use NodeJS v26.1.0 runtime environment to run my JavaScript apps on Linux Mint 22. First, I set up the project by creating a new local folder `testejs` and running `npm init`. I created a Github repo so I had the address for my init flow. I mostly code for Obsidian, which requires ESM instead of CommonJS, so I initialized as ESM with `"type": "module"`.
@@ -148,7 +158,7 @@ tsconfig.json
 
 I exclude the `dist` and `node_modules` from my git repo.
 
-### Set up TypeScript Watcher and Run with Node
+### Compile TypeScript and Run with Node
 
 ```
 tsc -w -p .
