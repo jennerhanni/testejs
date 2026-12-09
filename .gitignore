@@ -1,0 +1,25 @@
+# vscode
+.vscode 
+
+# Intellij
+*.iml
+.idea
+
+# saves-in-progress
+.~lock*
+
+# npm
+node_modules
+
+# They should be uploaded to GitHub releases instead.
+dist
+
+# Exclude sourcemaps
+*.map
+
+# obsidian
+data.json
+
+# Exclude macOS Finder (System Explorer) View States
+.DS_Store
+
