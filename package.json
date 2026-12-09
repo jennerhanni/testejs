@@ -15,11 +15,12 @@
     "url": "git+ssh://git@github.com/jennerhanni/testejs.git"
   },
   "license": "GPL-3.0",
-  "author": "Jenner Hanni",
+  "author": "Jenner Hanni <jennerhanni@fastmail.com> (http://jennerhanni.net/)",
   "type": "module",
   "main": "dist/main.js",
   "scripts": {
-    "dev": "npx tsc && node dist/main.js",
+    "clean": "rm -rf build dist",
+    "dev": "npm run clean && npx tsc && node dist/main.js",
     "test": "test"
   },
   "dependencies": {
