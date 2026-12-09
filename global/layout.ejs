@@ -1,0 +1,12 @@
+<%- include('html-head'); -%>
+
+<h1><%= title %></h1>
+<p>This is the page body.</p>
+
+<% if (people.length > 0){ %><ul>
+<% people.forEach(person => { %>
+    <li><%= person %></li>
+<% }) %>
+</ul><% } %>
+
+<%- include('html-foot'); -%>
