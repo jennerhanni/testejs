@@ -1,4 +1,5 @@
-console.log('foo')
+import ejs from 'ejs';
 
-const x = 'hi';
-console.log(x);
+let people = ['geddy', 'neil', 'alex'];
+let html = ejs.render('<%= people.join(", "); %>', {people});
+console.log(html);
